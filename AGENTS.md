@@ -1,3 +1,34 @@
+# Project guide
+This project builds animated, professional websites for freelance demos and client work.
+
+## Skills
+Skills are in `.agents/skills/`. Before starting a task, read the `SKILL.md` of every skill that matches it.
+
+| Task | Skill |
+|---|---|
+| Choose a library | `web-tool-selection` |
+| Start or set up a project | `web3d-project-setup` |
+| Choose or change colours | `website-color-selection` |
+| 3D scenes and models on screen | `r3f-3d-scenes` |
+| Scroll animation and smooth scrolling | `scroll-animation` |
+| Hover, cursor, shader and canvas effects | `web-effects` |
+| Compress or export 3D models | `model-optimization` |
+| Review, finish or deploy | `launch-checklist` |
+
+## Order for a new site
+1. Confirm business type and whether it is a demo or client site.
+2. Tools and setup.
+3. Colours.
+4. Page content and layout.
+5. 3D, scroll animation and effects, only where they help.
+6. Model compression, then the launch checklist.
+
+## Rules
+- If a listed skill is missing, say so instead of guessing its contents.
+- Keep animation restrained, mobile friendly and respectful of reduced motion.
+- Never invent reviews, client names or contact details.
+- Ask before deploying publicly or running downloaded install scripts.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
